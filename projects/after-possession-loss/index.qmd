@@ -1,6 +1,6 @@
 ---
 title: "After Possession Loss: Predicting and Exploring Defensive Transitions"
-description: "I built a model and app to predict and analyze defensive transitions and test positioning changes. It won Demo Day for Twelve Football’s Deep Learning & AI in Sports course."
+description: "I built a model and app to predict and analyze defensive transitions and test positioning changes. It won Demo Day for Twelve Football’s Deep Learning and AI in Sports course."
 date: "2026-11-17"
 date-format: "MMMM D, YYYY"
 order: 0
@@ -25,6 +25,8 @@ css: presentation.css
 I developed the project during the eight-week course and demonstrated the app to five football industry judges on November 16, 2026. The panel voted it first out of 12 projects.
 
 The panel included Matteo Matteotti (Inter Milan), Michael Nanopoulos (SkillCorner), Jernej Flisar (Twelve Football), Sebastien Coustou (Gemini Sports AI) and Benjamin Mawdsley (City Football Group).
+
+Twelve Football issued my [certificate of completion (PDF)](twelve-football-course-certificate.pdf) for *Deep Learning and AI in Sports* on December 7, 2026.
 
 ```{=html}
 <div class="demo-day-links">
