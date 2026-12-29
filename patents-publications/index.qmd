@@ -28,21 +28,21 @@ Operational prediction on user-based contextual sessions, including anomaly dete
 :::
 
 ::: {.patent-card}
+### Multi-Modal Breach Detection with Time-Aware Graph ML
+[Granted · US]{.patent-status .granted} **US 12,841,105**
+
+Cybersecurity breach prediction using multiple data modalities and graph-based machine learning methods.
+
+[Google Patents](https://patents.google.com/patent/US20260095470A1/en){.card-link target="_blank"} · [USPTO grant](https://patentsgazette.uspto.gov/week51/OG/html/1553-4/US12841105-20261222.html){.card-link target="_blank"}
+:::
+
+::: {.patent-card}
 ### Source Code Programming Language Prediction
 [Pending]{.patent-status} **US20240086187A1**
 
 Machine learning system for classifying source-code programming language from source-code artifacts.
 
 [Google Patents](https://patents.google.com/patent/US20240086187A1/en){.card-link target="_blank"}
-:::
-
-::: {.patent-card}
-### Multi-Modal Breach Detection with Time-Aware Graph ML
-[Pending]{.patent-status} **US20260095470A1**
-
-Cybersecurity breach prediction using multiple data modalities and graph-based machine learning methods.
-
-[Google Patents](https://patents.google.com/patent/US20260095470A1/en){.card-link target="_blank"}
 :::
 
 ::: {.patent-card}
